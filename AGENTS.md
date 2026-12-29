@@ -21,7 +21,6 @@ config.work.sops.yml     # encrypted config; every value is encrypted
 .sops.yaml               # SOPS creation defaults (recipient, MAC mode)
 dotfiles/                # dotfile sources (keepassxc, vscode, zsh, ...)
 roles/                   # Ansible roles: dotfiles, ide, java, macos, python, sops
-vars/ssh_config.enc.yml  # Ansible Vault file (not SOPS)
 main.yml                 # Ansible entry point
 bootstrap.sh             # first-run bootstrap
 ```
