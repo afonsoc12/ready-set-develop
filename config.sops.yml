@@ -8,16 +8,16 @@
 # ==================================================
 # Role: dotfiles
 # ==================================================
-dotfiles_auth_home: ENC[AES256_GCM,data:WoTYGKbmZPgOrXo=,iv:DFhbBx2BA44Lfd5wdO59SxUZkCEAg3E3ygix/ADS2eI=,tag:bAh8KGpxuqEyc6ugT990kw==,type:str]
-dotfiles_secrets_src: ENC[AES256_GCM,data:NwJm9akJwp7vqSF+Q3pwLV+BqiDutdGT5w==,iv:+mDLoVDyyWG2bPgN9gM7caCfEEG1CahC+fja9k7M784=,tag:NB8Pk8/GN6jruwd3DqUBrQ==,type:str]
+dotfiles_auth_home: ENC[AES256_GCM,data:RmrXVuc7tBoQ4P0=,iv:Haf1d0W+leWhFzGCbsy8OULyBcn3l2WQeFB7tAbEJ40=,tag:/KVQutMuUk8flxqMvtfpyA==,type:str]
+dotfiles_secrets_src: ENC[AES256_GCM,data:AHl8iXpaFRGT5ytmpuAVLgvwZO/x38QHgQ==,iv:ldjEh+gyT+DxABc4kfqUuV0J3/RwaB/8SS06C7NV4M8=,tag:owR/go3a5mpN3E6DCfYNWw==,type:str]
 dotfiles_secrets:
     git:
-        email: ENC[AES256_GCM,data:fuwU/h30WOfzVPR92pDN+IPKp8690duAEI16pawZnPrwsTye1Aoqnvv/4A==,iv:IhoDgGPOxAt81MVjuJUWHAhZfSiCqlZPuI0VYzMK7Lw=,tag:pz3iapBqcpEEjKPx79KlWg==,type:str]
-        signing_key: ENC[AES256_GCM,data:0O4OTIH9FhSaOv1UURTieA==,iv:a2xpktayMo0LH4if7VMiRXOuWDpGyOKppSImbb3lock=,tag:annKbcd5N8dwRFPmrO733A==,type:str]
+        email: ENC[AES256_GCM,data:TWT3GA5p1j/i33fpF/9lKivRYb3D7l0CnJtNC+6qM+PvJLXK8rfvTRpcSg==,iv:yXQhwnog0hGY1jFvYif5NF4LyWDnAsWeXjRFRtyj2Ls=,tag:fe8VRGWivFCZHL3LiBIVrg==,type:str]
+        signing_key: ENC[AES256_GCM,data:NAebxraD8rVfoxrExPt6LQ==,iv:M39z9/0GNB0Ah0I3/ynsUQzB5t2CUGUDrDAjrMNEcs4=,tag:Y6Dv1lZWVNOAjJ3ooT4+ag==,type:str]
 dotfiles_zsh_extra_aliases:
-    cdgit: ENC[AES256_GCM,data:KXjBNC0PuKMsxaZ6Du1T3QH1qPh9B0bCE7ZWpfqj,iv:bFaiJRk2Dc7ZpFT/Z5kD7gCD57+sxf61kl1/8raTqic=,tag:bbQY9eIVsoZtuegED4IH1A==,type:str]
-    cddrive: ENC[AES256_GCM,data:6V/9fJh+38mjDA==,iv:nQDbI/YlE/Zyv1LCdlxVr3ZW2asarS7WJrCc36Vey/8=,tag:mq/1tWO1giBB0YLxU665mQ==,type:str]
-    rsd: ENC[AES256_GCM,data:1kWxg6ugW9QoCt8LjxM8upPBMPw/hgkVBna/WPttpaEWv+jfZGqKNv8TR+1+cbaEkbpF3RfhVzpVz2vhwMJIBLqnFshfxaRvADG/IOb0hfkFantcJhhd7ysLTAreniobObyC5+DgpSa38GVeYiOaDem94/wFMNfCvJXv5yVOzYsA74HR63s2otEq0cfqHPxMsm2GO56QAVCnjoqCwtlMzZSIgkL0F/8jVYA8rw1cX8RneCUQjnNp9DKTFR5h90piqb+kUJLlOAqchqRfWMDXMeIa9WXlzFbg19LIiRuQR5jgEs2IPfq+DYhhofrjyvYbc6Xx,iv:l9YlVg6paMEbhtqBmrAtq1P3qWD+NevoR78mvWdYMfs=,tag:nXAoti1tXoTSuof1FsAJwg==,type:str]
+    cdgit: ENC[AES256_GCM,data:dQDGOj1hxrmPC6q4Z38WZI+ocGq9+Y17KPDeVEva,iv:4VK+ooteWuPMQGN/CxO6CZDklZKiIb2BCHOGDUuQ36Y=,tag:F4OUjQyehnB7nvyD1jFMFw==,type:str]
+    cddrive: ENC[AES256_GCM,data:Cw6UtJHdpvlGww==,iv:Z0qNyf/XkD7YVWEcOSvJSkeKz9GD/f78yOdySYed6Os=,tag:bW1r1ZQJ2pYf4wRDm/4hqw==,type:str]
+    rsd: ENC[AES256_GCM,data:vM53BuE2FVomYUYrNOGanh+conWysMF5BSyJmDyx+7EsUuAIUP1P5COL2JYnixMd9ErI5jVauMTwGrhPF0U2K8wYPm0wPYJer9BEMhTLvZDJ956aTsbeIaa0JJhNh0dUZwf8j1pa8N6T/TxLoe7Uyu904kzUo9dxHvy27wcv8hqn5hzGt/wG41rh3MwNHknyMrIMca0Y89m6pTadTxWV87SlNyAVcLCG37sJgLedC/v3VkOaibgfOv8mm/14QvcmTe1qZKnb4eETdPQqdoi3OvY7FWyT99rySHEUjHIxFueWwm7rFMJ93Amac9sdXwYnIaWDkuENa9OpH06/hQ==,iv:SGYk3YOzcZ269iaViMaekIghSJ17+1rfwPZhJBl2dwo=,tag:1ZBBLfxCN220JM8RQp9O4g==,type:str]
 dotfiles_exclude:
     - agents
 # ==================================================
@@ -400,15 +400,15 @@ sops:
     age:
         - enc: |
             -----BEGIN AGE ENCRYPTED FILE-----
-            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBHcWdlcHlpZ0ZaUW5rUENM
-            TzFxaGhwT0NKQVhja0d4LzFTOEV5YW9MT1RNCnhzdFFkNkRXcGw0NmRBV3YrVmox
-            NGZCZGc5TlROd2pUYy81UGJ3Q3VYUlkKLS0tIEdRL1ovRUFxVFlzRVlOREhDOWV4
-            SnlTdzlLSzZ4bEFLQVJ4MHdsYXdtMmMKvEuV/o6iWIFCuR7sXH+WeS3otM4TIza+
-            bQmc2qA8bh2EjwhV2IdDw4hWmpjRdmEzneLVTKiaztPRpSyjfVOyNQ==
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSB5ajZidFN0T09GT3B2c2pM
+            ZHlLNGk5a2RhdE1RemF1bWZURUZ0a0RWaEFVCmNOeGZvQm9JOVVGOXkzVXdmYWZR
+            eDZOODlVRDFna3VtcHdxYzNlbHAxckEKLS0tIFJlcy8weThnaWRHQ3FmVEw0Qm1F
+            aU8yK2J6MHB4cVlKWmtoYzkwWnh2bEUK4S3jDGkrjGv/UgjYcAEGoE3Q7oE7lwrs
+            DEydj/9el8DTM/yjy65dzWiphQjK6xEiD7WSrRp3dcyqMW4jzGfQTg==
             -----END AGE ENCRYPTED FILE-----
           recipient: age1n2g0g2z9jdgnqx826e8d0d78y8z0lc7ngdadm3jw9gzpxj2nf5rs0hm6p6
     encrypted_regex: ^(dotfiles_auth_home|dotfiles_repo|dotfiles_secrets_src|dotfiles_secrets|dotfiles_zsh_extra_aliases)$
-    lastmodified: "2026-07-02T23:27:57Z"
-    mac: ENC[AES256_GCM,data:eAjiebTDWK3SOaAFmBpDauA8k/lfBPqPbaLg7fY4DJsOx65pFyUlIC4nuA0jrjTj3LP2GzDo3qzt98E7wDsFpzI2T5EMdprJ3jBZ6GL2k/zmKwmCaTDVAlsyu6JML4izaUTAf1nwSD5ZFZ+//owaVfchWY4zYg4RBQTK20/QVnM=,iv:aFLxQ99MS7myngD0HkKh8UYYqgVHiU3U/CL7USSx6Bo=,tag:E6zfqwfIfZexTNP5rd97TA==,type:str]
+    lastmodified: "2026-12-29T15:07:21Z"
+    mac: ENC[AES256_GCM,data:R0D47sKe2CxA4jsaqWrXR9hO9b7awbbQgRAN4QZcyWsR8YEa86HCgPTFCgY3dXuBo5DJogTAWiVOJBlhKpdwNFoMmvSShrhJ17sCjjM5UQ1e4zkq4+Ry/to42Pjv+ZwHhwMX6mpSJG+o0S0Sc/TomBmTH0W+I++29T0NGDNTpZ0=,iv:cL5ND7AhiHQ+IEG1HN6Hctw//SC3H10hFgQ+TNqlFn0=,tag:iHk4m2aYHMhZbs4I1vWJGQ==,type:str]
     mac_only_encrypted: true
-    version: 3.13.2
+    version: 3.13.3
