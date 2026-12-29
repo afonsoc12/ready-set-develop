@@ -384,7 +384,6 @@ macos_add_adobe_hosts: true
 ide_vscode_extensions:
     - anan.jetbrains-darcula-theme
     - anthropic.claude-code
-    - github.copilot
     - github.copilot-chat
     - github.vscode-github-actions
     - james-yu.latex-workshop
