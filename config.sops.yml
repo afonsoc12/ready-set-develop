@@ -88,6 +88,7 @@ homebrew_installed_packages:
     - yq
     - yt-dlp
 homebrew_cask_apps:
+    - android-platform-tools
     - arduino-ide
     - balenaetcher
     - bambu-studio
